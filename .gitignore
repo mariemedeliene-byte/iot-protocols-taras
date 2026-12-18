@@ -1,0 +1,11 @@
+# Секрети: реальні дані Wi-Fi і ключі не комітити
+secrets.h
+*.key
+*.pem
+.env
+__pycache__/
+*.pyc
+*.bak*
+*.zip
+old_greenhouse/
+benchmark*.csv
